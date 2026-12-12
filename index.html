@@ -2,16 +2,16 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
 <title>艾比大王爱徒培训课</title>
 <meta name="description" content="艾比大王爱徒培训课：14 道流程闯关题，全部答对才能通关，选错一题即失败。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="🎓 艾比大王爱徒培训课">
 <meta property="og:description" content="14 道流程闯关题，全部答对才能通关，选错一题即失败。">
-<meta property="og:image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Kb1ubEqc9oDUCexV4TscNT15nYw">
-<meta itemprop="image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Kb1ubEqc9oDUCexV4TscNT15nYw">
-<link rel="icon" type="image/png" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Kb1ubEqc9oDUCexV4TscNT15nYw">
-<link rel="apple-touch-icon" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Kb1ubEqc9oDUCexV4TscNT15nYw">
+<meta property="og:image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O5yYbBY3go05zTxDTJzcNdgkngf">
+<meta itemprop="image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O5yYbBY3go05zTxDTJzcNdgkngf">
+<link rel="icon" type="image/jpeg" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O5yYbBY3go05zTxDTJzcNdgkngf">
+<link rel="apple-touch-icon" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O5yYbBY3go05zTxDTJzcNdgkngf">
 <style>
   :root{
     --card:#ffffff; --primary:#7c5cff; --primary2:#9d7bff;
@@ -19,6 +19,7 @@
     --text:#1f2430; --sub:#6b7280; --line:#ece7ff;
   }
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
   body{
     font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
     background:linear-gradient(160deg,#f6f2ff,#eef7ff);
@@ -26,12 +27,20 @@
     padding:20px 14px 40px;
   }
   .wrap{width:100%;max-width:480px;}
-  .card{background:var(--card);border-radius:18px;padding:26px 20px;box-shadow:0 12px 34px rgba(124,92,255,.15);}
+  .card{background:var(--card);border-radius:18px;padding:26px 20px;box-shadow:0 12px 34px rgba(124,92,255,.15);position:relative;z-index:2;}
   h1{font-size:23px;text-align:center;margin-bottom:12px;letter-spacing:.5px;}
-  .avatar{
-    width:92px;height:92px;border-radius:50%;margin:0 auto 14px;display:block;
-    object-fit:cover;border:3px solid #ffe3f1;
-    box-shadow:0 0 0 4px #fff,0 10px 24px rgba(255,140,190,.35);
+  .duo{
+    display:flex;align-items:flex-end;justify-content:center;
+    margin:0 0 16px;
+  }
+  .ava{
+    width:88px;height:88px;border-radius:50%;object-fit:cover;
+    border:3px solid #fff;background:#fff;
+    box-shadow:0 8px 20px rgba(124,92,255,.28);
+  }
+  .ava-2{
+    width:66px;height:66px;margin-left:-20px;margin-bottom:4px;
+    border-color:#ffe3f1;box-shadow:0 6px 16px rgba(255,140,190,.35);
   }
   .sub{text-align:center;color:var(--sub);font-size:14px;line-height:1.75;margin-bottom:22px;}
   .sub b{color:var(--primary);}
@@ -41,6 +50,9 @@
     background:linear-gradient(90deg,var(--primary),var(--primary2));
     transition:transform .12s ease,box-shadow .2s ease;
     box-shadow:0 8px 18px rgba(124,92,255,.28);
+    -webkit-appearance:none;appearance:none;
+    touch-action:manipulation;
+    -webkit-user-select:none;user-select:none;
   }
   .btn:active{transform:scale(.985);}
   .btn.ghost{background:#f1edff;color:var(--primary);box-shadow:none;}
@@ -60,6 +72,9 @@
     padding:14px 16px;font-size:16px;line-height:1.55;color:var(--text);
     text-align:left;cursor:pointer;font-family:inherit;
     transition:border-color .15s,background .15s,color .15s;
+    -webkit-appearance:none;appearance:none;
+    touch-action:manipulation;
+    -webkit-user-select:none;user-select:none;
   }
   .opt:hover{border-color:var(--primary);background:#f3efff;}
   .opt:disabled{cursor:default;}
@@ -83,7 +98,7 @@
 
   .center{text-align:center;}
   .big-emoji{font-size:60px;line-height:1;margin-bottom:14px;}
-  .hidden{display:none;}
+  .hidden{display:none !important;}
   .foot{text-align:center;font-size:12px;color:#b8b3c9;margin-top:16px;}
   @media (max-width:360px){
     h1{font-size:20px;}
@@ -96,13 +111,16 @@
 <div class="wrap">
 
   <section id="home" class="card">
-    <img class="avatar" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Kb1ubEqc9oDUCexV4TscNT15nYw" alt="艾比大王爱徒培训课图标">
+    <div class="duo">
+      <img class="ava ava-1" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O5yYbBY3go05zTxDTJzcNdgkngf" alt="艾比大王爱徒培训课">
+      <img class="ava ava-2" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SEoCb74pzo1wl2xwE6OcqC2TnPc" alt="鼠鼠来啰">
+    </div>
     <h1>🎓 艾比大王爱徒培训课</h1>
     <p class="sub">
       一共 <b id="totalHome">14</b> 道题，全部答对才能通关。<br>
       选错任意一题即挑战失败，可重新开始。
     </p>
-    <button class="btn" onclick="startGame()">开始闯关</button>
+    <button class="btn" type="button" data-act="start">开始闯关</button>
   </section>
 
   <section id="quiz" class="card hidden">
@@ -120,14 +138,14 @@
     <div class="big-emoji">💥</div>
     <h1>挑战失败</h1>
     <p class="sub" id="failReason"></p>
-    <button class="btn" onclick="startGame()">重新开始</button>
+    <button class="btn" type="button" data-act="start">重新开始</button>
   </section>
 
   <section id="win" class="card center hidden">
     <div class="big-emoji">🏆</div>
     <h1>恭喜通关！</h1>
     <p class="sub">14 题全部回答正确，整套流程已经掌握啦。</p>
-    <button class="btn ghost" onclick="startGame()">再玩一次</button>
+    <button class="btn ghost" type="button" data-act="start">再玩一次</button>
   </section>
 
   <p class="foot" id="foot">答题时也可以按键盘 1 / 2 / 3 选择</p>
@@ -314,7 +332,7 @@ function render(){
 
     b.appendChild(num);
     b.appendChild(txt);
-    b.onclick = () => choose(b, op, item, i);
+    onPress(b, function(){ choose(b, op, item, i); });
     box.appendChild(b);
   });
 }
@@ -366,13 +384,60 @@ function winGame(){
   $("win").classList.remove("hidden");
 }
 
+/* ---------- 统一的点击绑定：click + touchend 双通道，兼容手机浏览器 ---------- */
+function onPress(el, fn){
+  if (!el) return;
+  let last = 0, sx = 0, sy = 0, moved = false;
+
+  el.addEventListener("touchstart", function(e){
+    moved = false;
+    const t = e.changedTouches && e.changedTouches[0];
+    if (t){ sx = t.clientX; sy = t.clientY; }
+  }, {passive:true});
+
+  el.addEventListener("touchmove", function(e){
+    const t = e.changedTouches && e.changedTouches[0];
+    if (!t) return;
+    if (Math.abs(t.clientX - sx) > 12 || Math.abs(t.clientY - sy) > 12) moved = true;
+  }, {passive:true});
+
+  el.addEventListener("touchend", function(e){
+    if (moved) return;
+    const already = e.defaultPrevented;
+    if (e.cancelable) e.preventDefault();
+    if (!already) fire(e);
+  }, {passive:false});
+
+  el.addEventListener("click", function(e){
+    if (e.defaultPrevented) return;
+    fire(e);
+  }, false);
+
+  function fire(e){
+    const now = Date.now();
+    if (now - last < 400) return;
+    last = now;
+    if (e && e.cancelable && !e.defaultPrevented) e.preventDefault();
+    fn(e);
+  }
+}
+
 document.addEventListener("keydown", (e) => {
+  if (!e.key) return;
   if ($("quiz").classList.contains("hidden") || locked) return;
   const map = { "1": 0, "2": 1, "3": 2, "a": 0, "b": 1, "c": 2 };
   const idx = map[e.key.toLowerCase()];
   if (idx === undefined) return;
   const buttons = document.querySelectorAll(".opt");
   if (buttons[idx]) buttons[idx].click();
+});
+
+/* 整张首页卡片都可以点，避免小屏幕上点不中按钮 */
+onPress($("home"), startGame);
+onPress($("fail"), startGame);
+onPress($("win"), startGame);
+document.querySelectorAll('[data-act="start"]').forEach(function(b){
+  onPress(b, startGame);
 });
 
 $("totalHome").textContent = QUESTIONS.length;
